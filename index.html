@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SR Commissions</title>
+  <meta name="description" content="Commission rates, samples, and terms for illustrator SR (@SR_4950 / @_SR4950_)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SR Commissions" />
+  <meta property="og:description" content="Commission rates, samples, and terms for illustrator SR (@SR_4950 / @_SR4950_)." />
+  <meta property="og:url" content="https://sr4950.github.io/" />
+  <meta property="og:image" content="https://sr4950.github.io/assets/sample_06.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SR Commissions" />
+  <meta name="twitter:description" content="Commission rates, samples, and terms for illustrator SR (@SR_4950 / @_SR4950_)." />
+  <meta name="twitter:image" content="https://sr4950.github.io/assets/sample_06.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2321182A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='30' fill='%23F5EBDD'%3ESR%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Noto+Sans+JP:wght@400;600;800&family=Noto+Sans+KR:wght@400;600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ground: #F5EBDD;
+      --surface: #FFF8EE;
+      --ink: #21182A;
+      --ink-muted: #5A4C66;
+      --accent: #B32055;
+      --accent-hover: #961946;
+      --rule: rgba(33, 24, 42, 0.16);
+      --rule-strong: #21182A;
+      --font-display-en: "Barlow Condensed", sans-serif;
+      --font-body-en: "Source Sans 3", system-ui, sans-serif;
+      --font-ja: "Noto Sans JP", sans-serif;
+      --font-ko: "Noto Sans KR", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    ::selection { background: var(--accent); color: var(--surface); }
+
+    body {
+      background: var(--ground);
+      color: var(--ink);
+      font-family: var(--font-body-en);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    html:lang(ja) body { font-family: var(--font-ja); line-height: 1.75; }
+    html:lang(ko) body { font-family: var(--font-ko); line-height: 1.7; word-break: keep-all; }
+
+    h1, h2, h3 {
+      font-family: var(--font-display-en);
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+    html:lang(ja) h1, html:lang(ja) h2, html:lang(ja) h3 {
+      font-family: var(--font-ja);
+      letter-spacing: -0.02em;
+    }
+    html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3 {
+      font-family: var(--font-ko);
+      letter-spacing: -0.025em;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; height: auto; }
+    button { font: inherit; color: inherit; }
+
+    /* Focus rings */
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* Header Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--ground);
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .site-mark {
+      font-family: var(--font-display-en);
+      font-weight: 800;
+      font-size: 1.45rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .nav-group a {
+      text-underline-offset: 4px;
+    }
+    .nav-group a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .lang-bar {
+      display: inline-flex;
+      border: 1.5px solid var(--rule-strong);
+      border-radius: 3px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--ink-muted);
+      border-right: 1px solid var(--rule);
+    }
+    .lang-btn:last-child { border-right: 0; }
+    .lang-btn.active {
+      background: var(--ink);
+      color: var(--surface);
+    }
+    .lang-btn:hover:not(.active) {
+      color: var(--ink);
+    }
+
+    /* Layout Container */
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero: Artwork-led Editorial Spread */
+    .hero {
+      padding: 40px 0 56px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.65fr;
+      gap: 36px;
+      align-items: end;
+    }
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .status-line {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .hero h1 {
+      font-size: clamp(2.5rem, 4.6vw, 4.1rem);
+      font-weight: 800;
+      line-height: 1.02;
+    }
+    html:lang(ja) .hero h1, html:lang(ko) .hero h1 {
+      font-size: clamp(2.1rem, 3.8vw, 3.2rem);
+      line-height: 1.15;
+    }
+    .hero-lead {
+      font-size: 1.04rem;
+      color: var(--ink);
+      max-width: 34ch;
+    }
+    .hero-meta {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 6px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      border-radius: 3px;
+      border: 1.5px solid var(--rule-strong);
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-accent {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--surface);
+    }
+    .btn-accent:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+    .btn-line {
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-line:hover {
+      background: var(--ink);
+      color: var(--surface);
+    }
+
+    .hero-plate {
+      margin: 0;
+    }
+    .plate-frame {
+      background: var(--surface);
+      padding: 8px;
+      border: 1px solid var(--rule);
+      cursor: zoom-in;
+    }
+    .plate-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .plate-caption {
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    /* Sections */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .section:last-of-type { border-bottom: 0; }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      font-size: clamp(1.9rem, 3vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+    html:lang(ja) .section-head h2, html:lang(ko) .section-head h2 {
+      font-size: clamp(1.55rem, 2.5vw, 2.1rem);
+    }
+    .section-sub {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      max-width: 58ch;
+    }
+
+    /* Editorial Gallery (Original Aspect Ratios) */
+    .spread-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .spread-row {
+      display: grid;
+      gap: 24px;
+      align-items: start;
+    }
+    .spread-row.wide-left { grid-template-columns: 1fr 1.89fr; }
+    .spread-row.wide-right { grid-template-columns: 1fr 1fr; }
+    .spread-row.even { grid-template-columns: 1.07fr 1fr; }
+    .spread-row.pano { grid-template-columns: 1fr; }
+
+    .art-item {
+      margin: 0;
+    }
+    .art-item .plate-frame {
+      transition: border-color 0.15s ease;
+    }
+    .art-item .plate-frame:hover {
+      border-color: var(--accent);
+    }
+    .art-item figcaption {
+      margin-top: 7px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Pricing Table */
+    .sheet {
+      background: var(--surface);
+      border: 1.5px solid var(--rule-strong);
+      border-radius: 3px;
+      overflow-x: auto;
+    }
+    .rate-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+      min-width: 560px;
+    }
+    .rate-table th, .rate-table td {
+      padding: 16px 20px;
+      text-align: left;
+      border-bottom: 1px solid var(--rule);
+    }
+    .rate-table thead th {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      border-bottom: 1.5px solid var(--rule-strong);
+      background: rgba(33, 24, 42, 0.03);
+    }
+    .rate-table th.col-num, .rate-table td.col-num {
+      text-align: right;
+    }
+    .rate-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+    .crop-name {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .crop-hint {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+    .price-cell {
+      font-weight: 800;
+      font-size: 1.12rem;
+      white-space: nowrap;
+    }
+    .price-cell.r18 { color: var(--accent); }
+    .price-cell.na { color: var(--ink-muted); font-weight: 400; font-size: 0.92rem; }
+
+    .rate-footnotes {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .sub-block h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .line-list {
+      list-style: none;
+    }
+    .line-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 0.94rem;
+    }
+    .line-list li span:first-child { color: var(--ink-muted); }
+    .line-list li strong {
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .rush-note {
+      margin-top: 10px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    /* Do / Ask / No: 3 Horizontal Rules */
+    .scope-list {
+      border-top: 1.5px solid var(--rule-strong);
+    }
+    .scope-row {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 24px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: baseline;
+    }
+    .scope-label {
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+    .scope-label.is-no { color: var(--accent); }
+    .scope-body {
+      font-size: 0.96rem;
+      color: var(--ink);
+      max-width: 72ch;
+    }
+    .scope-policy {
+      margin-top: 14px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Process & Terms: Single Editorial Flow */
+    .terms-layout {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .process-list {
+      list-style: none;
+      counter-reset: step;
+      border-top: 1.5px solid var(--rule-strong);
+    }
+    .process-list li {
+      counter-increment: step;
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .process-list li::before {
+      content: counter(step) ".";
+      font-family: var(--font-display-en);
+      font-weight: 800;
+      font-size: 1.25rem;
+      line-height: 1.25;
+      color: var(--accent);
+    }
+    .process-list strong {
+      display: block;
+      font-size: 0.98rem;
+      margin-bottom: 3px;
+    }
+    .process-list p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .tos-groups {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .tos-group h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .tos-group ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-width: 68ch;
+    }
+    .tos-group li {
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+      padding-left: 14px;
+      position: relative;
+    }
+    .tos-group li::before {
+      content: "·";
+      position: absolute;
+      left: 0;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    /* Order Sheet & Contact */
+    .order-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .paper-form {
+      background: var(--surface);
+      border: 1.5px solid var(--rule-strong);
+      border-radius: 3px;
+      padding: 24px;
+    }
+    .paper-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .paper-head h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+    .form-preview {
+      font-family: inherit;
+      font-size: 0.92rem;
+      line-height: 1.8;
+      color: var(--ink);
+      white-space: pre-wrap;
+    }
+
+    .channel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .channel-group h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--rule-strong);
+    }
+    .channel-links {
+      list-style: none;
+    }
+    .channel-links li {
+      border-bottom: 1px solid var(--rule);
+    }
+    .channel-links a {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 11px 0;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .channel-links a span:last-child {
+      font-weight: 400;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+    .channel-links a:hover {
+      color: var(--accent);
+    }
+    .channel-note {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    footer {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 24px 48px;
+      border-top: 1.5px solid var(--rule-strong);
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(24, 17, 31, 0.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      width: auto;
+      max-width: 94vw;
+      max-height: 88vh;
+      border: 4px solid var(--surface);
+    }
+    .lb-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--rule-strong);
+      border-radius: 3px;
+      padding: 6px 14px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(12px);
+      background: var(--ink);
+      color: var(--surface);
+      padding: 10px 18px;
+      border-radius: 3px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      z-index: 120;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 860px) {
+      .topbar-inner { padding: 10px 16px; gap: 10px; }
+      .nav-group { gap: 12px; font-size: 0.84rem; }
+      .nav-group .hide-sm { display: none; }
+      .wrap { padding: 0 16px; }
+      .hero { padding: 24px 0 40px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 22px; }
+      .hero-plate { order: -1; }
+      .section { padding: 44px 0; }
+      .spread-row.wide-left,
+      .spread-row.wide-right,
+      .spread-row.even,
+      .rate-footnotes,
+      .terms-layout,
+      .order-grid { grid-template-columns: 1fr; gap: 24px; }
+      .scope-row { grid-template-columns: 1fr; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="site-mark" href="#">SR</a>
+      <nav class="nav-group">
+        <a href="#samples" data-i18n="nav_samples">Samples</a>
+        <a href="#pricing" data-i18n="nav_pricing">Rates</a>
+        <a href="#scope" class="hide-sm" data-i18n="nav_scope">Scope</a>
+        <a href="#terms" class="hide-sm" data-i18n="nav_terms">Terms</a>
+        <a href="#order" data-i18n="nav_order">Order</a>
+      </nav>
+      <div class="lang-bar" role="group" aria-label="Language">
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ja">日本語</button>
+        <button class="lang-btn" data-lang="ko">한국어</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="status-line" data-i18n="status_line">Open for commissions · Current queue 2–4 weeks</div>
+          <h1 data-i18n="hero_title">SR<br />Commissions</h1>
+          <p class="hero-lead" data-i18n="hero_lead">I draw OCs, fan art, and VTuber starting screens. I take R-18 commissions, too.</p>
+          <p class="hero-meta" data-i18n="hero_meta">PayPal (USD) for overseas · Artmug / Bank transfer for KR</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#pricing" data-i18n="cta_rates">See rates</a>
+            <a class="btn btn-line" href="#order" data-i18n="cta_order">Request form</a>
+          </div>
+        </div>
+        <figure class="hero-plate">
+          <div class="plate-frame" data-lightbox="assets/sample_06.jpg">
+            <img src="assets/sample_06.jpg" alt="SR featured full body illustration sample" />
+          </div>
+          <figcaption class="plate-caption">
+            <span data-i18n="hero_cap_l">Full body · Background</span>
+            <span data-i18n="hero_cap_r">Tap to view larger</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="samples">
+      <div class="section-head">
+        <h2 data-i18n="samples_h">Recent Work</h2>
+        <p class="section-sub" data-i18n="samples_sub">Cel and soft-shaded character pieces shown in original framing.</p>
+      </div>
+      <div class="spread-stack">
+        <div class="spread-row wide-left">
+          <figure class="art-item">
+            <div class="plate-frame" data-lightbox="assets/sample_02.jpg">
+              <img src="assets/sample_02.jpg" alt="Full body standing character illustration" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-i18n="cap_02">Full body · Plain background</span>
+              <span>5:7</span>
+            </figcaption>
+          </figure>
+          <figure class="art-item">
+            <div class="plate-frame" data-lightbox="assets/sample_03.jpg">
+              <img src="assets/sample_03.jpg" alt="Winter bust-up illustration" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-i18n="cap_03">Bust-up · Snow scene</span>
+              <span>4:3</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="spread-row wide-right">
+          <figure class="art-item">
+            <div class="plate-frame" data-lightbox="assets/sample_04.jpg">
+              <img src="assets/sample_04.jpg" alt="Graphic bust-up illustration" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-i18n="cap_04">Bust-up · Graphic cover</span>
+              <span>16:9</span>
+            </figcaption>
+          </figure>
+          <figure class="art-item">
+            <div class="plate-frame" data-lightbox="assets/sample_01.jpg">
+              <img src="assets/sample_01.jpg" alt="Night bedroom full scene illustration" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-i18n="cap_01">Streaming / Scene · Night lighting</span>
+              <span>16:9</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="spread-row even">
+          <figure class="art-item">
+            <div class="plate-frame" data-lightbox="assets/sample_05.jpg">
+              <img src="assets/sample_05.jpg" alt="Night room thigh-up illustration" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-i18n="cap_05">Thigh-up · Light suggestive</span>
+              <span>16:9</span>
+            </figcaption>
+          </figure>
+          <figure class="art-item">
+            <div class="plate-frame" data-lightbox="assets/sample_07.jpg">
+              <img src="assets/sample_07.jpg" alt="Gaming chair streaming illustration" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-i18n="cap_07">Streaming screen · Full body</span>
+              <span>5:3</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="spread-row pano">
+          <figure class="art-item">
+            <div class="plate-frame" data-lightbox="assets/sample_08.jpg">
+              <img src="assets/sample_08.jpg" alt="Wide pin-up illustration" loading="lazy" />
+            </div>
+            <figcaption>
+              <span data-i18n="cap_08">Wide pin-up · Suggestive</span>
+              <span>2.5:1</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="section-head">
+        <h2 data-i18n="pricing_h">Rates</h2>
+        <p class="section-sub" data-i18n="pricing_sub">Base rates in USD for one character. Send your references and I will quote the full piece.</p>
+      </div>
+
+      <div class="sheet">
+        <table class="rate-table">
+          <thead>
+            <tr>
+              <th data-i18n="th_crop">Crop</th>
+              <th class="col-num" data-i18n="th_sfw">Personal SFW</th>
+              <th class="col-num" data-i18n="th_r18">Personal R-18</th>
+              <th class="col-num" data-i18n="th_comm">Streaming / Commercial (2x)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span class="crop-name" data-i18n="row_bust">Bust-up</span>
+                <span class="crop-hint" data-i18n="hint_bust">Head and shoulders to upper chest</span>
+              </td>
+              <td class="col-num price-cell" data-i18n="p_sfw_bust">$80</td>
+              <td class="col-num price-cell na" data-i18n="p_r18_bust">Ask</td>
+              <td class="col-num price-cell" data-i18n="p_comm_bust">$160</td>
+            </tr>
+            <tr>
+              <td>
+                <span class="crop-name" data-i18n="row_thigh">Thigh-up</span>
+                <span class="crop-hint" data-i18n="hint_thigh">Upper body down to mid-thigh</span>
+              </td>
+              <td class="col-num price-cell" data-i18n="p_sfw_thigh">$110</td>
+              <td class="col-num price-cell r18" data-i18n="p_r18_thigh">$165</td>
+              <td class="col-num price-cell" data-i18n="p_comm_thigh">$220</td>
+            </tr>
+            <tr>
+              <td>
+                <span class="crop-name" data-i18n="row_full">Full body</span>
+                <span class="crop-hint" data-i18n="hint_full">Head to toe or full reclining pose</span>
+              </td>
+              <td class="col-num price-cell" data-i18n="p_sfw_full">$150</td>
+              <td class="col-num price-cell r18" data-i18n="p_r18_full">$210</td>
+              <td class="col-num price-cell" data-i18n="p_comm_full">$300</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rate-footnotes">
+        <div class="sub-block">
+          <h3 data-i18n="addons_h">Extras</h3>
+          <ul class="line-list" id="addons-list"></ul>
+        </div>
+        <div class="sub-block">
+          <h3 data-i18n="rush_h">Priority / Rush Deadlines</h3>
+          <ul class="line-list" id="rush-list"></ul>
+          <p class="rush-note" data-i18n="rush_note">Because I work through an existing queue, rush slots count from payment date and require checking availability first.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="scope">
+      <div class="section-head">
+        <h2 data-i18n="scope_h">What I Draw</h2>
+        <p class="section-sub" data-i18n="scope_sub">If your request sits outside these lines, ask first with references.</p>
+      </div>
+      <div class="scope-list">
+        <div class="scope-row">
+          <div class="scope-label" data-i18n="sc_yes_l">Yes</div>
+          <div class="scope-body" data-i18n="sc_yes_b"></div>
+        </div>
+        <div class="scope-row">
+          <div class="scope-label" data-i18n="sc_ask_l">Ask first</div>
+          <div class="scope-body" data-i18n="sc_ask_b"></div>
+        </div>
+        <div class="scope-row">
+          <div class="scope-label is-no" data-i18n="sc_no_l">No</div>
+          <div class="scope-body" data-i18n="sc_no_b"></div>
+        </div>
+      </div>
+      <p class="scope-policy" data-i18n="scope_policy">R-18 commissions are strictly for adult characters only.</p>
+    </section>
+
+    <section class="section" id="terms">
+      <div class="section-head">
+        <h2 data-i18n="terms_h">Process &amp; Terms</h2>
+        <p class="section-sub" data-i18n="terms_sub">Commissioning me means you agree to the points below.</p>
+      </div>
+      <div class="terms-layout">
+        <div>
+          <ol class="process-list" id="process-list"></ol>
+        </div>
+        <div class="tos-groups" id="tos-groups"></div>
+      </div>
+    </section>
+
+    <section class="section" id="order">
+      <div class="section-head">
+        <h2 data-i18n="order_h">Order</h2>
+        <p class="section-sub" data-i18n="order_sub">Send the filled form and your references to @_SR4950_ on X or by email. I will send a PayPal invoice once we confirm the quote.</p>
+      </div>
+      <div class="order-grid">
+        <div class="paper-form">
+          <div class="paper-head">
+            <h3 data-i18n="form_h">Request Form</h3>
+            <button class="btn btn-accent" id="copy-btn" data-i18n="btn_copy">Copy request form</button>
+          </div>
+          <div class="form-preview" id="order-template"></div>
+        </div>
+        <div class="channel-list">
+          <div class="channel-group">
+            <h3 data-i18n="ch_contact_h">Where to send requests</h3>
+            <ul class="channel-links">
+              <li>
+                <a href="https://x.com/_SR4950_" target="_blank" rel="noopener">
+                  <span data-i18n="ch_x">X (DM)</span>
+                  <span>@_SR4950_</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:sr4950.4950@gmail.com">
+                  <span data-i18n="ch_mail">Email</span>
+                  <span>sr4950.4950@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://artmug.kr/index.php?channel=view&uid=47060" target="_blank" rel="noopener">
+                  <span data-i18n="ch_artmug">Artmug (Korea)</span>
+                  <span>artmug.kr</span>
+                </a>
+              </li>
+            </ul>
+            <p class="channel-note" data-i18n="ch_pay_note">Payment: PayPal invoice in USD for overseas clients. Artmug or bank transfer for domestic KR clients.</p>
+          </div>
+          <div class="channel-group">
+            <h3 data-i18n="ch_ext_h">Other platforms</h3>
+            <ul class="channel-links">
+              <li>
+                <a href="https://www.pixiv.net/users/1496200" target="_blank" rel="noopener">
+                  <span data-i18n="ch_pixiv">Pixiv (Requests open)</span>
+                  <span>pixiv.net/users/1496200</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://linktr.ee/sr4950" target="_blank" rel="noopener">
+                  <span data-i18n="ch_linktree">All links</span>
+                  <span>linktr.ee/sr4950</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>SR (@SR_4950 / @_SR4950_)</span>
+    <span data-i18n="footer_note">No AI training, NFTs, or unauthorized commercial use.</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lb-close" data-i18n="lb_close">Close</button>
+    <img id="lb-img" src="" alt="Enlarged sample" />
+  </div>
+  <div class="toast" id="toast">Copied</div>
+
+  <script>
+    const I18N = {
+      en: {
+        title: "SR Commissions",
+        nav_samples: "Samples",
+        nav_pricing: "Rates",
+        nav_scope: "Scope",
+        nav_terms: "Terms",
+        nav_order: "Order",
+        status_line: "Open for commissions · Current queue 2–4 weeks",
+        hero_title: "SR<br />Commissions",
+        hero_lead: "I draw OCs, fan art, and VTuber starting screens. I take R-18 commissions, too.",
+        hero_meta: "PayPal (USD) for overseas · Artmug / Bank transfer for KR",
+        cta_rates: "See rates",
+        cta_order: "Request form",
+        hero_cap_l: "Full body · Background",
+        hero_cap_r: "Click to view larger",
+        samples_h: "Recent Work",
+        samples_sub: "Cel and soft-shaded character pieces shown in original framing.",
+        cap_02: "Full body · Plain background",
+        cap_03: "Bust-up · Winter scene",
+        cap_04: "Bust-up · Graphic cover",
+        cap_01: "Streaming screen · Night lighting",
+        cap_05: "Thigh-up · Light suggestive",
+        cap_07: "Streaming screen · Full body",
+        cap_08: "Wide pin-up · Light suggestive",
+        pricing_h: "Rates",
+        pricing_sub: "Base rates in USD for one character. Send your references and I will quote the full piece.",
+        th_crop: "Crop",
+        th_sfw: "Personal SFW",
+        th_r18: "Personal R-18",
+        th_comm: "Streaming / Commercial (2x)",
+        row_bust: "Bust-up",
+        hint_bust: "Head and shoulders to chest",
+        row_thigh: "Thigh-up",
+        hint_thigh: "Upper body down to mid-thigh",
+        row_full: "Full body",
+        hint_full: "Head to toe or full reclining pose",
+        p_sfw_bust: "$80",
+        p_r18_bust: "Ask",
+        p_comm_bust: "$160",
+        p_sfw_thigh: "$110",
+        p_r18_thigh: "$165",
+        p_comm_thigh: "$220",
+        p_sfw_full: "$150",
+        p_r18_full: "$210",
+        p_comm_full: "$300",
+        addons_h: "Extras",
+        addons: [
+          ["Simple background", "$15"],
+          ["Detailed background", "$50+"],
+          ["Alt versions (expression, outfit, R-18)", "Free to $25 each"],
+          ["Extra character, male partner, or complex props", "Quoted by reference"],
+          ["Private (no portfolio or public posting)", "Extra fee"]
+        ],
+        rush_h: "Priority Deadlines",
+        rush: [
+          ["Within 4 weeks of payment", "+20%"],
+          ["Within 3 weeks of payment", "+40%"],
+          ["Within 2 weeks of payment", "+50%"],
+          ["Within 1 week of payment", "+100%"]
+        ],
+        rush_note: "Because I work through an existing queue, standard turnaround runs 2–4 weeks depending on slot order. Check availability before requesting a rush deadline.",
+        scope_h: "What I Draw",
+        scope_sub: "If your idea is not listed here, ask first with references.",
+        sc_yes_l: "Yes",
+        sc_yes_b: "OCs, fan art, solo female, hetero pairings, adult toys, bondage, VTuber starting screens, song covers, and desk mats.",
+        sc_ask_l: "Ask first",
+        sc_ask_b: "Mild violence or battle damage, petite adult body types.",
+        sc_no_l: "No",
+        sc_no_b: "Complex mecha, intricate monsters, gore, snuff, extreme fetishes, shota, elderly characters, furry, hyper proportions.",
+        scope_policy: "R-18 commissions are strictly for adult characters only.",
+        terms_h: "Process & Terms",
+        terms_sub: "Commissioning me means you agree to the points below.",
+        process: [
+          ["Check schedule & quote", "Send your references, crop, intended use, and desired deadline."],
+          ["Payment", "Once we confirm the quote and slot, I send a PayPal invoice in USD."],
+          ["Rough sketch review", "Check pose and expression at the sketch stage. Standard adjustments happen here."],
+          ["Finish & delivery", "Final high-resolution PNG delivered after completion."]
+        ],
+        tos_groups: [
+          ["Schedule & Revisions", [
+            "Standard turnaround is 2 to 4 weeks depending on the active queue. I let you know in advance if anything shifts.",
+            "Basic revisions are included during the rough sketch stage. Changes requested after sketch approval cost extra unless it is my mistake.",
+            "Cancellations and refunds are only available before you approve the rough sketch."
+          ]],
+          ["Usage & Copyright", [
+            "I keep copyright on personal commissions. Do not resell, trace, edit, or claim authorship.",
+            "Streaming and commercial rate (2x) covers thumbnails, waiting screens, song covers, and agreed merchandise.",
+            "AI training, NFTs, and unagreed commercial use are prohibited."
+          ]],
+          ["Privacy & Refusal", [
+            "I may post finished work in my portfolio or on X unless you arrange a private fee.",
+            "I may decline requests that fall outside my guidelines or current schedule."
+          ]]
+        ],
+        order_h: "Order",
+        order_sub: "Send the form and your references to @_SR4950_ on X or by email. I will send a PayPal invoice once we agree on the price.",
+        form_h: "Request Form",
+        btn_copy: "Copy request form",
+        toast_copied: "Request form copied",
+        ch_contact_h: "Send requests",
+        ch_x: "X (DM)",
+        ch_mail: "Email",
+        ch_artmug: "Artmug (Korea)",
+        ch_pay_note: "Overseas payments are billed in USD via PayPal invoice after the quote is confirmed.",
+        ch_ext_h: "Other links",
+        ch_pixiv: "Pixiv (Requests open)",
+        ch_linktree: "All links",
+        footer_note: "No AI training, NFTs, or unauthorized commercial use.",
+        lb_close: "Close",
+        order_template: `Type: Personal SFW / Personal R-18 / Streaming / Commercial
+Crop: Bust-up / Thigh-up / Full body
+References: (links or images)
+Pose & mood:
+Background / Alt versions:
+Canvas size & usage:
+Desired deadline: (Standard queue / Rush)
+Keep private: Yes / No`
+      },
+      ja: {
+        title: "SRのイラスト依頼",
+        nav_samples: "サンプル",
+        nav_pricing: "料金",
+        nav_scope: "描けるもの",
+        nav_terms: "規約",
+        nav_order: "ご依頼",
+        status_line: "受付中 · 通常納期 2〜4週間（予約順）",
+        hero_title: "SRの<br />イラスト依頼",
+        hero_lead: "オリキャラ、ファンアート、配信の待機画面を描いています。R-18のご依頼も受けています。",
+        hero_meta: "海外はPayPal（米ドル） · 韓国国内はArtmug / 口座振込",
+        cta_rates: "料金を見る",
+        cta_order: "依頼テンプレ",
+        hero_cap_l: "全身 · 背景あり",
+        hero_cap_r: "クリックで拡大",
+        samples_h: "最近の絵",
+        samples_sub: "アニメ塗り・ブラシ塗りの作例です。元の比率のまま載せています。",
+        cap_02: "全身 · 背景なし",
+        cap_03: "胸上 · 冬景色",
+        cap_04: "胸上 · グラフィック演出",
+        cap_01: "配信画面 · 夜のライティング",
+        cap_05: "太ももまで · 軽めの露出",
+        cap_07: "配信待機画面 · 全身",
+        cap_08: "横長イラスト · 軽めの露出",
+        pricing_h: "料金",
+        pricing_sub: "料金は1キャラ分の目安です（米ドル）。資料をもとにお見積もりします。",
+        th_crop: "描写範囲",
+        th_sfw: "個人・全年齢",
+        th_r18: "個人・R-18",
+        th_comm: "配信・商用（2倍）",
+        row_bust: "胸上",
+        hint_bust: "顔から胸まわりまで",
+        row_thigh: "太ももまで",
+        hint_thigh: "上半身から太もも付近まで",
+        row_full: "全身",
+        hint_full: "頭から足先まで",
+        p_sfw_bust: "$80",
+        p_r18_bust: "要相談",
+        p_comm_bust: "$160",
+        p_sfw_thigh: "$110",
+        p_r18_thigh: "$165",
+        p_comm_thigh: "$220",
+        p_sfw_full: "$150",
+        p_r18_full: "$210",
+        p_comm_full: "$300",
+        addons_h: "追加料金",
+        addons: [
+          ["簡単な背景", "$15"],
+          ["描き込み背景", "$50〜"],
+          ["差分（表情・衣装・R-18）", "無料〜$25 / 1点"],
+          ["人数追加・男性キャラ・複雑な衣装や小物", "資料を見て見積もり"],
+          ["実績非公開（SNS・ポートフォリオ掲載なし）", "追加料金あり"]
+        ],
+        rush_h: "お急ぎ対応（決済日から起算）",
+        rush: [
+          ["4週間以内", "+20%"],
+          ["3週間以内", "+40%"],
+          ["2週間以内", "+50%"],
+          ["1週間以内", "+100%"]
+        ],
+        rush_note: "予約が埋まっていることがあるため、通常は順番どおり2〜4週間ほどかかります。お急ぎ枠は空き状況を先に確認してください。",
+        scope_h: "描けるもの",
+        scope_sub: "迷う内容があれば、資料を添えて先に聞いてください。",
+        sc_yes_l: "描ける",
+        sc_yes_b: "オリキャラ、ファンアート、女性単体、男女カプ、大人向けアイテム、拘束・緊縛、配信待機画面、歌ってみたイラスト、デスクマット。",
+        sc_ask_l: "要相談",
+        sc_ask_b: "軽めの流血やダメージ表現、小柄な体型の成人キャラ。",
+        sc_no_l: "描けない",
+        sc_no_b: "複雑なメカ、細かいモンスター、グロ、スナッフ、過激な猟奇表現、ショタ、老人、ケモノ、ハイパー体型。",
+        scope_policy: "R-18のご依頼は成人キャラクターのみ受けています。",
+        terms_h: "進め方と規約",
+        terms_sub: "ご依頼の時点で、以下の内容に同意いただいたものとして進めます。",
+        process: [
+          ["日程と見積もり確認", "資料、描写範囲、用途、希望納期を送ってください。"],
+          ["お支払い", "金額と枠が決まったら、PayPalの請求書（米ドル）をお送りします。"],
+          ["ラフ確認", "構図と表情をチェックしていただきます。通常の修正はこの段階で行います。"],
+          ["仕上げと納品", "完成後、高解像度PNGでお渡しします。"]
+        ],
+        tos_groups: [
+          ["納期と修正・返金", [
+            "通常の納期は予約順で2〜4週間です。遅れる場合は先に連絡します。",
+            "ラフ段階での通常修正は料金内です。ラフ確定後の修正は、こちらのミスを除き追加料金がかかります。",
+            "キャンセルと返金はラフ確定前まで対応します。"
+          ]],
+          ["使用範囲と著作権", [
+            "個人鑑賞用の著作権は作家に残ります。再配布、自作発言、トレス、無断加工はやめてください。",
+            "配信・商用料金（2倍）はサムネイル、待機画面、歌ってみた、合意したグッズ利用を含みます。",
+            "AI学習、NFT化、合意外の商用利用は禁止です。"
+          ]],
+          ["公開と辞退", [
+            "完成した絵はポートフォリオやXに載せることがあります。非公開希望は事前にお知らせください。",
+            "規約に合わない内容や日程が合わないご依頼はお断りする場合があります。"
+          ]]
+        ],
+        order_h: "ご依頼方法",
+        order_sub: "資料を添えて、X（@_SR4950_）のDMかメールで送ってください。金額が決まったらPayPalの請求書をお送りします。",
+        form_h: "依頼テンプレート",
+        btn_copy: "依頼テンプレをコピー",
+        toast_copied: "テンプレートをコピーしました",
+        ch_contact_h: "送り先",
+        ch_x: "X（DM）",
+        ch_mail: "メール",
+        ch_artmug: "Artmug（韓国国内向け）",
+        ch_pay_note: "海外からのお支払いは、見積もり確定後にPayPal請求書（米ドル）で案内します。",
+        ch_ext_h: "その他リンク",
+        ch_pixiv: "Pixiv（リクエスト受付中）",
+        ch_linktree: "リンクまとめ",
+        footer_note: "AI学習、NFT化、無断商用利用は禁止です。",
+        lb_close: "閉じる",
+        order_template: `用途：個人・全年齢 / 個人・R-18 / 配信用 / 商用
+範囲：胸上 / 太ももまで / 全身
+資料：（URLや画像）
+ポーズ・雰囲気：
+背景・差分：
+サイズ・使用先：
+希望納期：（通常順 / お急ぎ希望）
+実績非公開：あり / なし`
+      },
+      ko: {
+        title: "SR 커미션",
+        nav_samples: "샘플",
+        nav_pricing: "단가표",
+        nav_scope: "작업 범위",
+        nav_terms: "진행과 약관",
+        nav_order: "신청",
+        status_line: "커미션 접수 중 · 통상 납기 2~4주 (대기열 순)",
+        hero_title: "SR 커미션",
+        hero_lead: "자캐, 팬아트, 방송 대기화면을 그립니다. R&#8209;18 작업도 받습니다.",
+        hero_meta: "국내 아트머그 · 계좌이체 / 해외 PayPal (USD)",
+        cta_rates: "단가표 보기",
+        cta_order: "신청 양식",
+        hero_cap_l: "전신 · 배경 포함",
+        hero_cap_r: "클릭해서 크게 보기",
+        samples_h: "최근 작업",
+        samples_sub: "셀식·반셀식 작업 샘플입니다. 자르지 않고 원래 구도 그대로 올렸습니다.",
+        cap_02: "전신 · 배경 없음",
+        cap_03: "흉상 · 설경 배경",
+        cap_04: "흉상 · 그래픽 연출",
+        cap_01: "방송 대기화면 · 야간 조명",
+        cap_05: "허벅지까지 · 가벼운 노출",
+        cap_07: "방송 대기화면 · 전신",
+        cap_08: "와이드 핀업 · 가벼운 노출",
+        pricing_h: "단가표",
+        pricing_sub: "표의 금액은 캐릭터 1명 기준 기본가입니다. 자료를 보고 최종 견적을 드립니다.",
+        th_crop: "구도",
+        th_sfw: "개인 비상업",
+        th_r18: "개인 R-18",
+        th_comm: "방송 · 상업용 (2배)",
+        row_bust: "흉상",
+        hint_bust: "얼굴부터 가슴 위쪽까지",
+        row_thigh: "허벅지까지",
+        hint_thigh: "상반신부터 허벅지 중간까지",
+        row_full: "전신",
+        hint_full: "머리부터 발끝까지",
+        p_sfw_bust: "90,000원",
+        p_r18_bust: "문의",
+        p_comm_bust: "180,000원",
+        p_sfw_thigh: "120,000원",
+        p_r18_thigh: "190,000원",
+        p_comm_thigh: "240,000원",
+        p_sfw_full: "150,000원",
+        p_r18_full: "250,000원",
+        p_comm_full: "300,000원",
+        addons_h: "추가금 항목",
+        addons: [
+          ["간단한 배경", "10,000원"],
+          ["상세 배경", "50,000원~"],
+          ["차분 추가 (표정 · 의상 · R-18)", "무료 ~ 30,000원"],
+          ["인물 추가 · 복잡한 의상 및 소품", "자료 확인 후 견적"],
+          ["비공개 요청 (샘플 · 포트폴리오 미공개)", "추가금 협의"]
+        ],
+        rush_h: "빠른 마감 (결제일 기준)",
+        rush: [
+          ["4주 이내", "+20%"],
+          ["3주 이내", "+40%"],
+          ["2주 이내", "+50%"],
+          ["1주 이내", "+100%"]
+        ],
+        rush_note: "미리 잡힌 예약 일정이 있어 통상 작업 기간은 대기열 순서대로 2~4주입니다. 빠른 마감은 결제 전 일정 확인이 필요합니다.",
+        scope_h: "작업 범위",
+        scope_sub: "목록에 없는 내용은 자료와 함께 먼저 물어봐 주세요.",
+        sc_yes_l: "가능",
+        sc_yes_b: "자캐(OC), 팬아트, 여성 단독, 남녀 구도, 성인 소품, 구속·긴박, 방송 대기화면, 커버곡 일러스트, 장패드.",
+        sc_ask_l: "사전 문의",
+        sc_ask_b: "가벼운 폭력이나 전투 데미지 표현, 체형이 작은 성인 캐릭터.",
+        sc_no_l: "불가",
+        sc_no_b: "복잡한 메카닉, 정밀한 몬스터, 고어, 스너프, 과도한 기괴 표현, 쇼타, 노인, 퍼리, 하이퍼 체형.",
+        scope_policy: "R-18 작업은 성인 캐릭터만 의뢰받습니다.",
+        terms_h: "진행과 약관",
+        terms_sub: "의뢰 확정 시 아래 내용을 기준으로 작업합니다.",
+        process: [
+          ["일정과 견적 확인", "캐릭터 자료, 구도, 용도, 희망 마감일을 먼저 보내주세요."],
+          ["결제", "견적과 일정을 확인한 뒤 아트머그 안전결제나 계좌이체로 진행합니다."],
+          ["러프 확인", "러프 단계에서 구도와 표정을 맞춥니다. 기본 수정은 이 단계에서 진행합니다."],
+          ["완성과 전달", "마무리 후 고해상도 PNG 파일을 보내드립니다."]
+        ],
+        tos_groups: [
+          ["일정과 수정 · 환불", [
+            "통상 작업 기간은 기존 예약 순으로 2~4주이며, 일정이 바뀌면 미리 알려드립니다.",
+            "러프 단계의 기본 수정은 포함됩니다. 러프 확정 뒤 요청하는 수정은 작가 실수가 아니면 추가금이 붙습니다.",
+            "취소와 환불은 러프 확정 전까지만 가능합니다."
+          ]],
+          ["사용 범위와 저작권", [
+            "비상업 작업물의 저작권은 작가에게 남습니다. 재판매, 트레이싱, 2차 가공, 출처 위조는 금지합니다.",
+            "방송·상업용 단가(2배)는 대기화면, 커버곡, 썸네일, 합의된 굿즈 사용을 포함합니다.",
+            "AI 학습, NFT, 합의 없는 상업 이용은 금지합니다."
+          ]],
+          ["공개 여부와 거절", [
+            "완성작은 포트폴리오나 X에 올라갈 수 있습니다. 비공개가 필요하면 미리 말씀해 주세요.",
+            "작업 범위를 벗어나거나 일정이 맞지 않는 요청은 거절할 수 있습니다."
+          ]]
+        ],
+        order_h: "신청 방법",
+        order_sub: "자료와 함께 X DM(@_SR4950_), 이메일, 아트머그 중 편한 곳으로 보내 주세요. 국내 결제는 아트머그나 계좌이체로 받습니다.",
+        form_h: "커미션 신청 양식",
+        btn_copy: "신청 양식 복사",
+        toast_copied: "신청 양식을 복사했습니다",
+        ch_contact_h: "접수 경로",
+        ch_x: "X (DM)",
+        ch_mail: "이메일",
+        ch_artmug: "아트머그 (국내 안전결제)",
+        ch_pay_note: "국내는 아트머그 또는 계좌이체, 해외는 견적 확정 후 PayPal 인보이스로 결제합니다.",
+        ch_ext_h: "기타 링크",
+        ch_pixiv: "픽시브 (리퀘스트 접수 중)",
+        ch_linktree: "링크 모음",
+        footer_note: "AI 학습, NFT, 무단 상업 이용을 금지합니다.",
+        lb_close: "닫기",
+        order_template: `용도: 개인 비상업 / 개인 R-18 / 방송용 / 상업용
+구도: 흉상 / 허벅지까지 / 전신
+캐릭터 자료: (링크 또는 이미지)
+포즈와 분위기:
+배경 및 차분:
+사이즈와 사용처:
+희망 마감: (통상 대기열 / 빠른 마감)
+비공개 요청: 예 / 아니오`
+      }
+    };
+
+    let currentLang = "en";
+
+    function renderLang(lang) {
+      if (!I18N[lang]) lang = "en";
+      currentLang = lang;
+      const d = I18N[lang];
+      document.documentElement.lang = lang;
+      document.title = d.title;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const k = el.dataset.i18n;
+        if (d[k] !== undefined) el.innerHTML = d[k];
+      });
+
+      document.getElementById("addons-list").innerHTML = d.addons
+        .map(([k, v]) => `<li><span>${k}</span><strong>${v}</strong></li>`).join("");
+
+      document.getElementById("rush-list").innerHTML = d.rush
+        .map(([k, v]) => `<li><span>${k}</span><strong>${v}</strong></li>`).join("");
+
+      document.getElementById("process-list").innerHTML = d.process
+        .map(([title, body]) => `<li><div><strong>${title}</strong><p>${body}</p></div></li>`).join("");
+
+      document.getElementById("tos-groups").innerHTML = d.tos_groups
+        .map(([heading, items]) => `
+          <div class="tos-group">
+            <h3>${heading}</h3>
+            <ul>${items.map(t => `<li>${t}</li>`).join("")}</ul>
+          </div>
+        `).join("");
+
+      document.getElementById("order-template").textContent = d.order_template;
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => renderLang(btn.dataset.lang));
+    });
+
+    const toast = document.getElementById("toast");
+    let toastTimer = null;
+    document.getElementById("copy-btn").addEventListener("click", async () => {
+      const text = document.getElementById("order-template").textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      toast.textContent = I18N[currentLang].toast_copied;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+    });
+
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    document.querySelectorAll("[data-lightbox]").forEach(el => {
+      el.addEventListener("click", () => {
+        lbImg.src = el.dataset.lightbox;
+        lb.classList.add("open");
+        lb.setAttribute("aria-hidden", "false");
+      });
+    });
+    function closeLb() {
+      lb.classList.remove("open");
+      lb.setAttribute("aria-hidden", "true");
+    }
+    document.getElementById("lb-close").addEventListener("click", closeLb);
+    lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeLb(); });
+
+    const qLang = new URLSearchParams(location.search).get("lang");
+    if (qLang && I18N[qLang]) {
+      renderLang(qLang);
+    } else {
+      const nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("ko")) renderLang("ko");
+      else if (nav.startsWith("ja")) renderLang("ja");
+      else renderLang("en");
+    }
+  </script>
+</body>
+</html>
