@@ -789,7 +789,8 @@
               <th data-i18n="th_crop">Crop</th>
               <th class="col-num" data-i18n="th_sfw">Personal SFW</th>
               <th class="col-num" data-i18n="th_r18">Personal R-18</th>
-              <th class="col-num" data-i18n="th_comm">Streaming / Commercial (2x)</th>
+              <th class="col-num" data-i18n="th_comm">Streaming (2x)</th>
+              <th class="col-num" data-i18n="th_biz">Commercial (3x, ask)</th>
             </tr>
           </thead>
           <tbody>
@@ -801,6 +802,7 @@
               <td class="col-num price-cell" data-i18n="p_sfw_bust">$80</td>
               <td class="col-num price-cell na" data-i18n="p_r18_bust">Ask</td>
               <td class="col-num price-cell" data-i18n="p_comm_bust">$160</td>
+              <td class="col-num price-cell" data-i18n="p_biz_bust">$240+</td>
             </tr>
             <tr>
               <td>
@@ -810,6 +812,7 @@
               <td class="col-num price-cell" data-i18n="p_sfw_thigh">$110</td>
               <td class="col-num price-cell r18" data-i18n="p_r18_thigh">$165</td>
               <td class="col-num price-cell" data-i18n="p_comm_thigh">$220</td>
+              <td class="col-num price-cell" data-i18n="p_biz_thigh">$330+</td>
             </tr>
             <tr>
               <td>
@@ -819,6 +822,7 @@
               <td class="col-num price-cell" data-i18n="p_sfw_full">$150</td>
               <td class="col-num price-cell r18" data-i18n="p_r18_full">$210</td>
               <td class="col-num price-cell" data-i18n="p_comm_full">$300</td>
+              <td class="col-num price-cell" data-i18n="p_biz_full">$450+</td>
             </tr>
           </tbody>
         </table>
@@ -974,7 +978,8 @@
         th_crop: "Crop",
         th_sfw: "Personal SFW",
         th_r18: "Personal R-18",
-        th_comm: "Streaming / Commercial (2x)",
+        th_comm: "Streaming (2x)",
+        th_biz: "Commercial (3x, ask)",
         row_bust: "Bust-up",
         hint_bust: "Head and shoulders to chest",
         row_thigh: "Thigh-up",
@@ -984,12 +989,15 @@
         p_sfw_bust: "$80",
         p_r18_bust: "Ask",
         p_comm_bust: "$160",
+        p_biz_bust: "$240+",
         p_sfw_thigh: "$110",
         p_r18_thigh: "$165",
         p_comm_thigh: "$220",
+        p_biz_thigh: "$330+",
         p_sfw_full: "$150",
         p_r18_full: "$210",
         p_comm_full: "$300",
+        p_biz_full: "$450+",
         addons_h: "Extras",
         addons: [
           ["Simple background", "$15"],
@@ -1031,7 +1039,7 @@
           ]],
           ["Usage & Copyright", [
             "I keep copyright on personal commissions. Do not resell, trace, edit, or claim authorship.",
-            "Streaming and commercial rate (2x) covers thumbnails, waiting screens, song covers, and agreed merchandise.",
+            "Streaming rate (2x) covers thumbnails, waiting screens, and song covers. Commercial use (merchandise, resale, etc.) starts at 3x (ask for quote).",
             "AI training, NFTs, and unagreed commercial use are prohibited."
           ]],
           ["Privacy & Refusal", [
@@ -1092,7 +1100,8 @@ Keep private: Yes / No`
         th_crop: "描写範囲",
         th_sfw: "個人・全年齢",
         th_r18: "個人・R-18",
-        th_comm: "配信・商用（2倍）",
+        th_comm: "配信用（2倍）",
+        th_biz: "商用（3倍・要相談）",
         row_bust: "胸上",
         hint_bust: "顔から胸まわりまで",
         row_thigh: "太ももまで",
@@ -1102,12 +1111,15 @@ Keep private: Yes / No`
         p_sfw_bust: "$80",
         p_r18_bust: "要相談",
         p_comm_bust: "$160",
+        p_biz_bust: "$240〜",
         p_sfw_thigh: "$110",
         p_r18_thigh: "$165",
         p_comm_thigh: "$220",
+        p_biz_thigh: "$330〜",
         p_sfw_full: "$150",
         p_r18_full: "$210",
         p_comm_full: "$300",
+        p_biz_full: "$450〜",
         addons_h: "追加料金",
         addons: [
           ["簡単な背景", "$15"],
@@ -1149,7 +1161,7 @@ Keep private: Yes / No`
           ]],
           ["使用範囲と著作権", [
             "個人鑑賞用の著作権は作家に残ります。再配布、自作発言、トレス、無断加工はやめてください。",
-            "配信・商用料金（2倍）はサムネイル、待機画面、歌ってみた、合意したグッズ利用を含みます。",
+            "配信用料金（2倍）はサムネイル、待機画面、歌ってみたなどを含みます。商用利用（グッズ販売など）は3倍目安・要相談です。",
             "AI学習、NFT化、合意外の商用利用は禁止です。"
           ]],
           ["公開と辞退", [
@@ -1210,7 +1222,8 @@ Keep private: Yes / No`
         th_crop: "구도",
         th_sfw: "개인 비상업",
         th_r18: "개인 R-18",
-        th_comm: "방송 · 상업용 (2배)",
+        th_comm: "방송용 (2배)",
+        th_biz: "상업용 (3배·문의)",
         row_bust: "흉상",
         hint_bust: "얼굴부터 가슴 위쪽까지",
         row_thigh: "허벅지까지",
@@ -1220,12 +1233,15 @@ Keep private: Yes / No`
         p_sfw_bust: "90,000원",
         p_r18_bust: "문의",
         p_comm_bust: "180,000원",
+        p_biz_bust: "270,000원~",
         p_sfw_thigh: "120,000원",
         p_r18_thigh: "190,000원",
         p_comm_thigh: "240,000원",
+        p_biz_thigh: "360,000원~",
         p_sfw_full: "150,000원",
         p_r18_full: "250,000원",
         p_comm_full: "300,000원",
+        p_biz_full: "450,000원~",
         addons_h: "추가금 항목",
         addons: [
           ["간단한 배경", "10,000원"],
@@ -1267,7 +1283,7 @@ Keep private: Yes / No`
           ]],
           ["사용 범위와 저작권", [
             "비상업 작업물의 저작권은 작가에게 남습니다. 재판매, 트레이싱, 2차 가공, 출처 위조는 금지합니다.",
-            "방송·상업용 단가(2배)는 대기화면, 커버곡, 썸네일, 합의된 굿즈 사용을 포함합니다.",
+            "방송용 단가(2배)는 대기화면, 커버곡, 썸네일 등을 포함합니다. 상업용(굿즈 판매, 영리 목적 등)은 3배 기준 별도 문의입니다.",
             "AI 학습, NFT, 합의 없는 상업 이용은 금지합니다."
           ]],
           ["공개 여부와 거절", [
