@@ -283,6 +283,7 @@
       gap: 24px;
       align-items: start;
     }
+    .spread-row.rang-pair { grid-template-columns: 2.51fr 1fr; }
     .spread-row.wide-left { grid-template-columns: 1fr 1.89fr; }
     .spread-row.wide-right { grid-template-columns: 1fr 1fr; }
     .spread-row.even { grid-template-columns: 1.07fr 1fr; }
@@ -639,6 +640,7 @@
       .hero-grid { grid-template-columns: 1fr; gap: 22px; }
       .hero-plate { order: -1; }
       .section { padding: 44px 0; }
+      .spread-row.rang-pair,
       .spread-row.wide-left,
       .spread-row.wide-right,
       .spread-row.even,
@@ -699,7 +701,7 @@
         <p class="section-sub" data-i18n="samples_sub">Cel and soft-shaded character pieces shown in original framing.</p>
       </div>
       <div class="spread-stack">
-        <div class="spread-row wide-left">
+        <div class="spread-row rang-pair">
           <figure class="art-item">
             <div class="plate-frame" data-lightbox="assets/sample_09.jpg">
               <img src="assets/sample_09.jpg" alt="Warm fireplace fan art illustration" loading="lazy" />
